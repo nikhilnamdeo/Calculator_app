@@ -1,0 +1,123 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+  /* background: linear-gradient(135deg, #0f2027, #203a43, #2c5364); */
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* Calculator Box */
+  .calculator {
+  background: rgba(255, 255, 255, 0.05);
+  padding: 25px;
+  border-radius: 25px;
+  backdrop-filter: blur(15px);
+  border: 1px solid rgba(255,255,255,0.1);
+  box-shadow: 0 8px 40px rgba(0,0,0,0.6);
+  
+}
+
+/* Display */
+#display {
+  width: 100%;
+  height: 60px;
+  margin-bottom: 20px;
+  font-size: 26px;
+  text-align: right;
+  padding: 10px;
+  border-radius: 12px;
+  border: none;
+  outline: none;
+  background: #000;
+  color:white;
+  font-weight: bold;
+
+  box-shadow: 
+    inset 0 0 10px rgba(0,255,204,0.3),
+    0 0 10px rgba(0,255,204,0.2);
+}
+
+/* Buttons Grid */
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 70px);
+  gap: 12px;
+  justify-content: center;
+  /* grid-auto-rows: 60px; */
+}
+
+/* Default Buttons */
+button {
+  height: 60px;
+  font-size: 18px;
+  border: none;
+  border-radius: 15px;
+  cursor: pointer;
+  color: white;
+  background: linear-gradient(145deg, #2e2e4d, #1c1c2e);
+  transition: all 0.2s ease;
+
+  box-shadow: 
+    3px 3px 8px #141420,
+    -3px -3px 8px #3a3a5a;
+}
+
+/* Hover */
+button:hover {
+  transform: translateY(-3px) scale(1.05);
+  box-shadow: 
+    0 0 15px rgba(255,255,255,0.2);
+}
+
+/* Click */
+button:active {
+  transform: scale(0.92);
+  box-shadow: inset 0 0 10px rgba(0,0,0,0.5);
+}
+
+/* Special Buttons */
+button:nth-child(1) { background: linear-gradient(135deg, #ff3b3b, #ff6b6b); }   /* C */
+button:nth-child(2) { background: #ff8c42; }   /* DEL */
+button:nth-child(4),
+button:nth-child(8),
+button:nth-child(12),
+button:nth-child(16) {
+  background: #00bfff; /* operators */
+  
+}
+
+/* Equal button */
+button:nth-child(16) {
+  background: linear-gradient(135deg, #00c853, #00e676);
+  grid-row: span 2;
+  height: 100%;
+}
+
+/* Zero Button */
+.zero {
+  grid-column: span 2;
+}
+
+
+/* Operator buttons */
+button:nth-child(3),   /* / */
+button:nth-child(4),   /* * */
+button:nth-child(8),   /* - */
+button:nth-child(12)   /* + */
+{
+  background: linear-gradient(135deg, #ff9a00, #ff6a00);
+  
+}
+
+/* Hover effect */
+button:nth-child(3):hover,
+button:nth-child(4):hover,
+button:nth-child(8):hover,
+button:nth-child(12):hover {
+  background: #ffb74d;
+}
+
+
+
